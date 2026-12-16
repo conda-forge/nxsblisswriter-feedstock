@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.20.0"
+  version: "0.20.1"
 
 package:
   name: nxsblisswriter
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/nxsblisswriter/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7ada7b25250e8225a37c428c11942581993dc729dc4097798f30c83ecc5a3386
+  sha256: e11db0a1b5df6d8abb8ba8180d397fd89fe80e7828286d5724f9fdb573cbb59b
 
 build:
   noarch: python
